@@ -1,0 +1,1 @@
+stworzenie strony która będzie moim portfolio i tam np. takie interaktywne ze jak się zescrolluje w dol to się przesunie cos w prawo tak powoli elegancko
